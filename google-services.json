@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644823126964",
+    "project_id": "konsey-arena-2ea7f",
+    "storage_bucket": "konsey-arena-2ea7f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644823126964:android:70bedbf1be04aafd6bd8e1",
+        "android_client_info": {
+          "package_name": "com.konsey.arena"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKZzBIXa55YszKdjMPmE_QS788bMnE7do"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
